@@ -8,6 +8,7 @@ assignees: ''
 ---
 
 <!-- Please do not post usage questions here. Ask them on the PyPSA mailing list: https://groups.google.com/forum/#!forum/pypsa -->
+<!-- Please write this issue description yourself; do not post unedited AI-generated content. -->
 
 ## Describe the feature you'd like to see
 

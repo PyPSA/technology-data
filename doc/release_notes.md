@@ -22,6 +22,8 @@
 
 **Changes**
 
+* Added `gas capture` (post-combustion capture on dilute gas turbine exhaust) via `manual_input.csv`, with energy inputs from IEAGHG whole-plant studies so the CCGT CC efficiency penalty matches the published 6.7-7.9 percentage points instead of about half that from cement kiln inputs.
+
 * Added the process CO2 emissions of clinker calcination (`cement dry clinker`, `carbondioxide-output`, 0.52 t_CO2/t_clinker) and corrected the unit of its `heat-input` to MWh_th/t_clinker. (<https://github.com/PyPSA/technology-data/pull/266>)
 
 * Added `afforestation restorative` as carbon dioxide removal technology, with investment per hectare of new forest. (<https://github.com/PyPSA/technology-data/pull/254>)
